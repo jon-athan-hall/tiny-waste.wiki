@@ -24,3 +24,7 @@ $ git merge master && git push
 ```
 $ git checkout -b 1-meta-description-missing develop
 ```
+6. Confirm the new work branch is checked out.
+```
+$ git branch
+```
