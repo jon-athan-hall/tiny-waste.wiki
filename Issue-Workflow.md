@@ -1,7 +1,7 @@
 ![Rosie the Riveter](https://rosebeerhorst.files.wordpress.com/2011/10/194-519we-can-do-it-rosie-the-riveter-posters.jpg)
 
 # Get an Issue
-1. Click on the Projects tab, then click on the project to work on.
+1. Click on the **Projects** tab, then click on the project to work on.
 2. Pick out an issue and drag it to the **In progress** column.
 3. Click on the issue title, then click **assign yourself** under Assignees.
 4. Make a note of the issue number and title.
@@ -46,10 +46,19 @@ $ git add .
 ```
 $ git commit -m "#1 - Write whatever message in the imperative mood."
 ```
-# Prepare for Code Review
+# Set up the Pull Request
 1. Push the work branch to the remote repository at Github.
 ```
 $ git checkout 1-meta-description-missing
 $ git push -u origin 1-meta-description-missing
 ```
-2. 
+2. Click on the **Pull requests** tab, then click on the **New pull request** button.
+3. Select "develop" from the **base** dropdown.
+4. Select the work branch from the **compare** dropdown.
+5. Click the **Create pull request** button.
+6. Leave the premade title and comment as is since it lists all the commit messages nicely.
+7. Click the **Create pull request** button again.
+8. Visit the issue page, and click on **Linked pull requests** on the side.
+9. Find the pull request in the list and click it.
+10. Click on **Assignees**, then click **Clear assignees**.
+10. Click on the issue's project to open the project view, and drag the issue to the "Review in progress" column.
