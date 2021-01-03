@@ -53,11 +53,12 @@ $ git checkout 1-meta-description-missing
 $ git push -u origin 1-meta-description-missing
 ```
 2. Click on the "Pull requests" tab, then click on the "New pull request" button.
-3. Select `develop` from the "base" dropdown.
-4. Select the work branch from the "compare" dropdown.
-5. Click the "Create pull request" button.
-6. Leave the premade title and comment as is since it lists all the commit messages nicely.
-7. Click the "Create pull request" button again.
+3. Fill out some info on the pull request page.
+    * Select `develop` from the "base" dropdown.
+    * Select the work branch from the "compare" dropdown.
+    * Click the "Create pull request" button.
+6. Leave the premade title and comment since it lists all the commit messages.
+7. Click the "Create pull request" button **again**.
 8. Visit the issue page, and click on "Linked pull requests" on the side.
 9. Find the pull request in the list and click it.
 10. Click on "Assignees", then click "Clear assignees".
